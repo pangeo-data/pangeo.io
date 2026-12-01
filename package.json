@@ -21,7 +21,7 @@
     "@chakra-ui/system": "^2.6.2",
     "@emotion/react": "^11.13.3",
     "@emotion/styled": "^11.13.0",
-    "@fontsource-variable/inter": "^5.1.0",
+    "@fontsource-variable/inter": "^5.2.5",
     "@giscus/react": "^3.0.0",
     "@mdx-js/loader": "^3.0.1",
     "@mdx-js/react": "^3.0.1",
@@ -51,6 +51,6 @@
     "eslint-config-next": "15.0.2",
     "playwright": "^1.48.2",
     "typescript": ">=5.8.2",
-    "webpack": "^5.96.1"
+    "webpack": "^5.98.0"
   }
 }
