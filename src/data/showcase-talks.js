@@ -1,7 +1,230 @@
 export const ShowcaseTalks = [
   {
+    title:
+      'Pangeo lightning talks!',
+    url: '',  // TODO: Discourse announcement URL
+    date: '2026-12-02T16:00-05:00',
+    time: '4PM EST',
+    doi: '',
+    authors: [
+      {
+        name: '',
+        github: '',
+      },
+    ],
+  },
+  {
+    title:
+      'Building Analysis-Ready Antarctic Data Cubes with Pangeo',
+    url: 'https://discourse.pangeo.io/t/pangeo-showcase-building-analysis-ready-antarctic-data-cubes-with-pangeo-november-11-12-pm-est-17-00-utc/5851',
+    date: '2026-11-11T12:00-05:00',
+    time: '12PM EST',
+    doi: '',
+    authors: [
+      {
+        name: 'Dean Summers',
+        github: 'sunnydean',
+      },
+    ],
+  },
+  {
+    title:
+      'Firecube: A plugin-based batch ingestion engine for creating operational analysis-ready data cubes',
+    url: 'https://discourse.pangeo.io/t/pangeo-showcase-firecube-a-plugin-based-batch-ingestion-engine-for-creating-operational-analysis-ready-data-cubes-october-14-12-pm-edt-16-00-utc/5834',
+    date: '2026-10-14T12:00-04:00',
+    time: '12PM EDT',
+    doi: '',
+    authors: [
+      {
+        name: 'Armagan Karatosun',
+        github: 'armagankaratosun',
+      },
+      {
+        name: 'Anna-Lena Erdmann',
+        github: 'annaerdmann',
+      },
+    ],
+  },
+  {
+    title:
+      'Earth2Studio: A Python Toolkit for AI Weather and Climate Workflows',
+    url: 'https://discourse.pangeo.io/t/pangeo-showcase-earth2studio-a-python-toolkit-for-ai-weather-and-climate-workflows-september-30-12-pm-edt-16-00-utc/5825',
+    date: '2026-09-30T16:00-04:00',
+    time: '4PM EDT',
+    doi: '',
+    authors: [
+      {
+        name: 'Negin Sobhani',
+        github: 'negin513',
+      },
+    ],
+  },
+  {
+    title:
+      'insitubatch: Streaming ML Batches from Cloud Zarr Without Resharding',
+    url: 'https://discourse.pangeo.io/t/pangeo-showcase-insitubatch-streaming-ml-batches-from-cloud-zarr-without-resharding-september-16-12-pm-edt-16-00-utc/5812',
+    date: '2026-09-16T12:00-04:00',
+    time: '12PM EDT',
+    doi: '',
+    authors: [
+      {
+        name: 'David Stuebe',
+        github: 'emfdavid',
+      },
+    ],
+  },
+  {
+    title: 'Pangeo lightning talks!',
+    url: 'https://discourse.pangeo.io/t/spring-showcase-2026-close-out-lightning-talks-may-13-2026-at-12-pm-us-eastern/5587',
+    date: '2026-05-13T12:00-04:00',
+    time: '12PM EDT',
+    doi: '',
+    authors: [],
+  },
+  {
+    title: 'GitHub as a cloud portal for reproducible research workflows',
+    url: 'https://discourse.pangeo.io/t/pangeo-showcase-github-as-a-cloud-portal-for-reproducible-research-workflows/5551',
+    date: '2026-04-08T16:00-04:00',
+    time: '4PM EDT',
+    doi: '',
+    authors: [
+      {
+        name: 'Scott Henderson',
+        github: 'scottyhq',
+      },
+    ],
+  },
+  {
+    title: 'GPU-Accelerated Zarr',
+    url: 'https://discourse.pangeo.io/t/pangeo-showcase-gpu-accelerated-zarr-april-1-12-pm-us-eastern/5549',
+    date: '2026-04-01T12:00-04:00',
+    time: '12PM EDT',
+    doi: '',
+    authors: [
+      {
+        name: 'Tom Augspurger',
+        github: 'TomAugspurger',
+      },
+    ],
+  },
+  {
+    title: 'Visualizing zarr with zarr-layer',
+    url: 'https://discourse.pangeo.io/t/pangeo-showcase-visualizing-zarr-with-zarr-layer/5531',
+    date: '2026-03-11T16:00-04:00',
+    time: '4PM EDT',
+    doi: '',
+    authors: [
+      {
+        name: 'Shane Loeffler',
+        github: 'Shane98c',
+      },
+    ],
+  },
+  {
+    title: 'No shard feelings: GeoZarr rendering in QGIS, powered by GDAL',
+    url: 'https://discourse.pangeo.io/t/pangeo-showcase-no-shard-feelings-geozarr-rendering-in-qgis-powered-by-gdal-march-4-2026-at-12-pm-et/5526',
+    date: '2026-03-04T12:00-05:00',
+    time: '12PM EST',
+    doi: '',
+    authors: [
+      {
+        name: 'Wietze Suijker',
+        github: 'wietzesuijker',
+      },
+    ],
+  },
+  {
+    title: 'Pangeo lightning talks!',
+    url: 'https://discourse.pangeo.io/t/fall-showcase-close-out-lightning-talks-december-10-2025-at-12-pm-et/5467',
+    date: '2025-12-10T12:00-05:00',
+    time: '12PM EST',
+    doi: '',
+    authors: [
+      {
+        name: '',
+        github: '',
+      },
+    ],
+  },
+  {
+    title:
+      'Ensemble Weather Forecast Data Streaming with Kerchunk / VirtualiZarr',
+    url: 'https://discourse.pangeo.io/t/pangeo-showcase-ensemble-weather-forecast-data-streaming-with-kerchunk-virtualizarr-november-12-2025-at-12-pm-et/5442',
+    date: '2025-11-12T12:00-05:00',
+    time: '12PM EST',
+    doi: '',
+    authors: [
+      {
+        name: 'Nishadh Kalladath',
+        github: '',
+      },
+    ],
+  },
+  {
+    title:
+      'Unlocking scalable and accessible open science on the cloud with Zarr',
+    url: 'https://discourse.pangeo.io/t/pangeo-showcase-zarr-summit-review-unlocking-scalable-and-accessible-open-science-on-the-cloud-november-5-2025-at-4-pm-et/5435',
+    date: '2025-11-05T16:00-05:00',
+    time: '4PM EST',
+    doi: '',
+    authors: [
+      {
+        name: 'Max Jones',
+        github: 'maxrjones',
+      },
+      {
+        name: 'Joe Hamman',
+        github: 'jhamman',
+      },
+      {
+        name: 'Davis Bennett',
+        github: 'd-v-b',
+      },
+    ],
+  },
+  {
+    title:
+      'Tensors and back again: Xbatcher for filtering, resampling, and assembling deep learning model output',
+    url: 'https://discourse.pangeo.io/t/pangeo-showcase-tensors-and-back-again-xbatcher-for-filtering-resampling-and-assembling-deep-learning-model-output-october-8-2025-at-4-pm-et/5422',
+    date: '2025-10-08T16:00-04:00',
+    time: '4PM EDT',
+    doi: '',
+    authors: [
+      {
+        name: 'Keenan Ganz',
+        github: 's-kganz',
+      },
+    ],
+  },
+  {
+    title: "Let's Solve the Problem of Object Storage",
+    url: 'https://discourse.pangeo.io/t/pangeo-showcase-lets-solve-the-problem-of-object-storage-october-1-2025-at-12-pm-et/5417',
+    date: '2025-10-01T12:00-04:00',
+    time: '12PM EDT',
+    doi: '',
+    authors: [
+      {
+        name: 'Jarrett Keifer',
+        github: 'jkeifer',
+      },
+    ],
+  },
+  {
+    title: 'Pangeo lightning talks!',
+    url: 'https://discourse.pangeo.io/t/spring-showcase-close-out-lightning-talks-april-16-2025-at-12-pm-et/5047',
+    date: '2025-04-16T12:00-05:00',
+    time: '12PM EDT',
+    doi: '',
+    authors: [
+      {
+        name: '',
+        github: '',
+      },
+    ],
+  },
+  {
     title: 'Dask Array: Scaling Up for Terabyte-Level Performance',
-    url: '',
+    url: 'https://discourse.pangeo.io/t/pangeo-showcase-dask-array-scaling-up-for-terabyte-level-performance-april-9-2025-at-12-pm-et/5037',
     date: '2025-04-09T12:00-05:00',
     time: '12PM EDT',
     doi: '',
