@@ -2,8 +2,8 @@ export const ShowcaseTalks = [
   {
     title:
       'Pangeo lightning talks!',
-    url: '',  // TODO: Discourse announcement URL
-    date: '2026-12-02T16:00-05:00',
+    url: '',
+    date: '2026-12-16T16:00-05:00',
     time: '4PM EST',
     doi: '',
     authors: [
