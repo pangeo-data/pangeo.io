@@ -2,16 +2,11 @@ export const ShowcaseTalks = [
   {
     title:
       'Pangeo lightning talks!',
-    url: '',
+    url: 'https://discourse.pangeo.io/t/fall-showcase-close-out-lightning-talks-december-16-2026-at-4-pm-et-21-00-utc/5977',
     date: '2026-12-16T16:00-05:00',
     time: '4PM EST',
     doi: '',
-    authors: [
-      {
-        name: '',
-        github: '',
-      },
-    ],
+    authors: [],
   },
   {
     title:
